@@ -1,14 +1,12 @@
 <form>
-  <p>
-    <label>Title</label>
+  <app-control class="control" label="Title">
     <input name="title" id="title" />
-  </p>
-  <p>
-    <label>Request</label>
+  </app-control>
+  <app-control class="control" label="Request">
     <textarea name="request" id="request"></textarea>
-  </p>
+  </app-control>
   <p>
-    <button>
+    <button appButton>
       Submit
       <span class="icon"> ⌲ </span>
     </button>
