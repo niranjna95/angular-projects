@@ -1,3 +1,4 @@
-#new-ticket {
+:host {
+  display: block;
   width: 15rem;
 }
